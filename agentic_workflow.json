@@ -1,0 +1,233 @@
+[
+  {
+    "step_id": "step_2",
+    "stakeholder": "CPT (Fatema Alzaabi)",
+    "activity": "Received an email from the CRT requesting the creation of the candidate ID in JDE.",
+    "system": "Excel/Shared folder/JDE",
+    "agent_type": "EmailAgent"
+  },
+  {
+    "step_id": "step_3",
+    "stakeholder": "Unknown",
+    "activity": "ID Creation",
+    "system": "Manual",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_4",
+    "stakeholder": "CPT (Fatema Alzaabi)",
+    "activity": "Log in to JDE. Enter the BU code, date, candidate name, date of birth, and annual salary. Create the candidate ID individually in JDE.",
+    "system": "JDE",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_5",
+    "stakeholder": "CPT (Fatema Alzaabi)",
+    "activity": "Add the Passport details and validity date and complete the applicant entry details and address book revision (includes Father's name).",
+    "system": "JDE",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_6",
+    "stakeholder": "CPT (Fatema Alzaabi)",
+    "activity": "Update requisition information including salary details and once ID number is created, rename the candidate document including the ID number in the filename and upload in the shared folder.",
+    "system": "JDE",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_7",
+    "stakeholder": "CPT (Fatema Alzaabi)",
+    "activity": "Send an email to CRT with all the created IDs in JDE, copying the relevant team in CPT to continue the process.",
+    "system": "Email",
+    "agent_type": "EmailAgent"
+  },
+  {
+    "step_id": "step_8",
+    "stakeholder": "CPT (Santosh)",
+    "activity": "Update the Daily Allocation (Blue Collar & ADNOC) and share it via email, including the salary details, to proceed with the JOL creation.",
+    "system": "Email",
+    "agent_type": "EmailAgent"
+  },
+  {
+    "step_id": "step_9",
+    "stakeholder": "Parisima team",
+    "activity": "Email will be received from Parisima team with the employee details mentioning if employe is inside our outside the counrty.",
+    "system": "Email",
+    "agent_type": "EmailAgent"
+  },
+  {
+    "step_id": "step_10",
+    "stakeholder": "Unknown",
+    "activity": "Entry Permit / Change Status",
+    "system": "Manual",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_11",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Log in to the TECOM Portal, select New Request, click View Services and click Apply for New Employee Visa.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_12",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Select if the employee is Inside, type the Visa file number and visa expiry date from the visa page.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_13",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Sellect the button if employee is outsourced or not",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_14",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Select the duration of visa  (1 year or 2 years) and priority type for your application if Normal - 10 days or Express - 3 days.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_15",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Select continue button to upload the document to upload the PP copy in JPG format) and click review applicant details.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_16",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Review the passport details, EID details (if applicable) and update if required.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_17",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Enter applicant details and click Save.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_18",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Review applicant details and proceed to payment",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_19",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Receipt will be generated immediately for online payments.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_20",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Download the Receipt and application status. (screenshot)",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_21",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Once approved, save the document and forward to Parisima team.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_22",
+    "stakeholder": "Parisima team",
+    "activity": "Candidate Arrival (Outside)",
+    "system": "Manual",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_23",
+    "stakeholder": "Unknown",
+    "activity": "Medical / EID (Biometrics) / Residence Permit Application ",
+    "system": "Manual",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_24",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Notification from the Portal will be received via email regarding Medical application along with location and the schedule.",
+    "system": "TECOM Portal",
+    "agent_type": "EmailAgent"
+  },
+  {
+    "step_id": "step_25",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Forward the Medical schedule to Parisima to arrange employee.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_26",
+    "stakeholder": "Parisima team",
+    "activity": "Update CPT once medical is done.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_27",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Track the status in the Portal and once the result is available in the Portal, update the tracker. (status will be changed to EID application / RP under process.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_28",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Notification will be received from the Portal.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_29",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Download the EID application from the Portal and forward to Parisima Team.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_30",
+    "stakeholder": "Parisima team",
+    "activity": "EID (Biometrics)",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_31",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Notification from the Portal will be received regarding the Residence Permit Application / TECOM ID card.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_32",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Download the RP application and TECOM ID and upload in DMS.",
+    "system": "TECOM Portal / DMS",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_33",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "Forward to Parisima Team.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  },
+  {
+    "step_id": "step_34",
+    "stakeholder": "CPT (Alya) ",
+    "activity": "EID Delivery (manually track the EID delivery if there is  a delay and communcaite to the Parisima team.",
+    "system": "TECOM Portal",
+    "agent_type": "SystemLoginAgent"
+  }
+]
